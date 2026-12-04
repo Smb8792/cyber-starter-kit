@@ -13,33 +13,34 @@
     .nav-wrap { max-width: 1100px; margin: auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
     .brand { font-weight: 700; font-size: 1.15rem; }
     .brand span { color: var(--accent); }
-    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.1rem; font-size: 0.92rem; font-weight: 500; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1rem; font-size: 0.92rem; font-weight: 500; }
     nav a:hover { color: #fff; text-decoration: underline; }
-    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color: #fff; padding: 4rem 1.5rem; text-align: center; }
-    .hero h1 { font-size: 2.3rem; max-width: 800px; margin: 0 auto 1rem; line-height: 1.2; }
-    .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto 2rem; color: #cbd5e1; }
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color: #fff; padding: 3.5rem 1.5rem; text-align: center; }
+    .hero h1 { font-size: 2.25rem; max-width: 800px; margin: 0 auto 1rem; line-height: 1.2; }
+    .hero p { font-size: 1.08rem; max-width: 700px; margin: 0 auto 1.75rem; color: #cbd5e1; }
     .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.75rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; font-size: 0.98rem; }
     .btn:hover { background: #0284c7; }
     .btn-sm { padding: 0.5rem 1rem; font-size: 0.88rem; margin-top: 0.85rem; }
     .btn-outline { background: transparent; border: 2px solid #fff; margin-left: 0.75rem; }
-    .container { max-width: 1100px; margin: auto; padding: 3rem 1.5rem; scroll-margin-top: 70px; }
-    h2 { font-size: 1.8rem; color: var(--navy); margin-bottom: 0.4rem; }
-    .subtitle { color: var(--muted); margin-bottom: 1.75rem; font-size: 1.02rem; }
+    .container { max-width: 1100px; margin: auto; padding: 2.5rem 1.5rem; scroll-margin-top: 70px; }
+    h2 { font-size: 1.75rem; color: var(--navy); margin-bottom: 0.35rem; }
+    .subtitle { color: var(--muted); margin-bottom: 1.5rem; font-size: 1rem; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-    .stat-num { font-size: 2.25rem; font-weight: 800; color: var(--blue); }
+    .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--blue); }
     .stat-label { font-weight: 600; margin: 0.25rem 0 0.5rem; }
-    .checklist-item { display: flex; align-items: flex-start; gap: 0.85rem; padding: 0.95rem 0.5rem; border-bottom: 1px solid var(--border); }
+    .checklist-item { display: flex; align-items: flex-start; gap: 0.85rem; padding: 0.9rem 0.5rem; border-bottom: 1px solid var(--border); }
     .checklist-item:last-child { border-bottom: none; }
     .checklist-item input[type="checkbox"] { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--success); cursor: pointer; flex-shrink: 0; }
     .progress-bar { background: var(--border); height: 12px; border-radius: 999px; overflow: hidden; margin: 0.85rem 0 1.25rem; }
     .progress-fill { background: var(--success); height: 100%; width: 0%; transition: width 0.3s ease; }
-    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.35rem; }
-    input[type="text"], input[type="email"], select { width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; }
+    .form-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    @media (max-width: 768px) { .form-grid { grid-template-columns: 1fr; } }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.35rem; color: var(--text); }
+    input[type="text"], input[type="email"], select { width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; background: #fff; }
     .badge { display: inline-block; background: #e0f2fe; color: var(--blue); font-size: 0.78rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; margin-bottom: 0.5rem; }
-    .bib-entry { margin-bottom: 1.2rem; padding-left: 1.5rem; text-indent: -1.5rem; }
-    .bib-note { text-indent: 0; color: var(--muted); font-size: 0.93rem; margin-top: 0.3rem; }
+    .bib-entry { margin-bottom: 1.1rem; padding-left: 1.5rem; text-indent: -1.5rem; }
+    .bib-note { text-indent: 0; color: var(--muted); font-size: 0.92rem; margin-top: 0.25rem; }
     footer { background: var(--navy); color: #cbd5e1; text-align: center; padding: 2rem 1.5rem; font-size: 0.92rem; margin-top: 2rem; }
     @media print {
       header, .hero, #problem, #solution, #checklist, #tools, #workshop, #research, footer, .no-print { display: none; }
@@ -76,21 +77,9 @@
   <h2>Why Small Businesses Need Protection Now</h2>
   <p class="subtitle">National cybersecurity data shows solo owners and small shops face enterprise-level threats without enterprise budgets.</p>
   <div class="grid-3">
-    <div class="card">
-      <div class="stat-num">81.9%</div>
-      <div class="stat-label">No Paid Employees</div>
-      <p>Nearly 4 in 5 U.S. small businesses are solo owners ("non-employer firms") with zero dedicated IT support (NIST CSWP 50 / SBA).</p>
-    </div>
-    <div class="card">
-      <div class="stat-num">83%</div>
-      <div class="stat-label">Involve Ransomware</div>
-      <p>Ransomware was part of 83% of small and midsize business breaches, often entering through unpatched software (Verizon 2026 DBIR).</p>
-    </div>
-    <div class="card">
-      <div class="stat-num">$3.05B</div>
-      <div class="stat-label">Lost to Fake Business Emails</div>
-      <p>Business Email Compromise (BEC) caused $3.05 billion in reported losses in 2025, increasingly powered by AI-written lures (FBI IC3).</p>
-    </div>
+    <div class="card"><div class="stat-num">82%</div><div class="stat-label">No Paid Employees</div><p>About 82% of U.S. small businesses are solo owners ("non-employer firms") with zero dedicated IT support (NIST CSWP 50 / SBA).</p></div>
+    <div class="card"><div class="stat-num">83%</div><div class="stat-label">Involve Ransomware</div><p>Ransomware was part of 83% of small and midsize business breaches, often entering through unpatched software (Verizon 2026 DBIR).</p></div>
+    <div class="card"><div class="stat-num">$3.05B</div><div class="stat-label">Lost to Fake Business Emails</div><p>Business Email Compromise (BEC) caused $3.05 billion in reported losses in 2025, increasingly powered by AI-written lures (FBI IC3).</p></div>
   </div>
 </section>
 
@@ -98,50 +87,40 @@
   <h2>Our Three-Part Community Solution</h2>
   <p class="subtitle">Translating federal NIST and CISA standards into practical steps any owner can finish in one afternoon.</p>
   <div class="grid-3">
-    <div class="card">
-      <span class="badge">PART 1</span>
-      <h3>Plain-Language Checklist</h3>
-      <p>A jargon-free, one-page action sheet covering Multi-Factor Authentication (MFA), automatic updates, offline backups, and payment verification.</p>
-    </div>
-    <div class="card">
-      <span class="badge">PART 2</span>
-      <h3>Free 1-Hour Hands-On Class</h3>
-      <p>An in-person workshop near Penn State Abington led by IST students. Owners bring their phone or laptop and leave with protections turned on.</p>
-    </div>
-    <div class="card">
-      <span class="badge">PART 3</span>
-      <h3>Fill-in-the-Blank Incident Plan</h3>
-      <p>A printable emergency card listing bank fraud desks, legal contacts, and immediate containment steps so owners know who to call during an attack.</p>
-    </div>
+    <div class="card"><span class="badge">PART 1</span><h3>Plain-Language Checklist</h3><p>A jargon-free, one-page action sheet covering Multi-Factor Authentication (MFA), automatic updates, offline backups, and payment verification.</p></div>
+    <div class="card"><span class="badge">PART 2</span><h3>Free 1-Hour Hands-On Class</h3><p>An in-person workshop near Penn State Abington led by IST students. Owners bring their phone or laptop and leave with protections turned on.</p></div>
+    <div class="card"><span class="badge">PART 3</span><h3>Fill-in-the-Blank Incident Plan</h3><p>A printable emergency card listing bank fraud desks, legal contacts, and immediate containment steps so owners know who to call during an attack.</p></div>
   </div>
 </section>
 
 <section id="checklist" class="container" style="padding-top: 0;">
   <div class="card">
     <h2>Interactive 1-Page Cyber Starter Checklist</h2>
-    <p class="subtitle" style="margin-bottom: 0.5rem;">Check off each step below to track your business's baseline readiness (adapted from NIST SP 1300 &amp; CSWP 50).</p>
-    <p id="score-text" style="font-weight: 700; color: var(--blue);">Readiness Score: 0 / 6 Completed (0%)</p>
+    <p class="subtitle" style="margin-bottom: 0.5rem;">Check off each step below to track your baseline readiness (adapted from NIST SP 1300 &amp; CSWP 50).</p>
+    <p id="score-text" style="font-weight: 700; color: var(--blue);">Readiness Score: 0 / 4 Completed (0%)</p>
     <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
 
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
-      <div><strong>1. Turn On Multi-Factor Authentication (MFA)</strong><p>Enable app-based MFA or passkeys on your email, online banking, accounting software, website, and password manager.</p></div>
-    </div>
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
-      <div><strong>2. Use Long, Unique Passwords (15+ Characters)</strong><p>Stop reusing passwords across accounts. Store unique 15+ character passphrases in a password manager and change default Wi-Fi router passwords.</p></div>
-    </div>
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
-      <div><strong>3. Turn On Automatic Software Updates</strong><p>Enable automatic updates on Windows/macOS, iPhones/Androids, web browsers, and payment terminals to close known security holes.</p></div>
-    </div>
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
-      <div><strong>4. Keep an Offline Backup &amp; Test It</strong><p>Back up critical customer, tax, and operational files to an external hard drive (unplugged after backup) or versioned cloud storage, and test restoring a file.</p></div>
-    </div>
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
-      <div><strong>5. Follow the "Call Before You Pay" Rule</strong><p>Never wire money or change vendor bank routing numbers based solely on an email or text. Call the vendor using a known, trusted phone number first.</p></div>
-    </div>
-    <div class="checklist-item">
-      <input type="checkbox" class="chk" onchange="updateProgress()" />
+    <div class="checklist-item"><input type="checkbox" class="chk" onclick="calcScore()" /><div><strong>1. Turn On Multi-Factor Authentication (MFA) &amp; Strong Passwords</strong><p>Enable app-based MFA or passkeys on your email, online banking, accounting software, and website, using unique 15+ character passwords.</p></div></div>
+    <div class="checklist-item"><input type="checkbox" class="chk" onclick="calcScore()" /><div><strong>2. Let Software Updates Install Automatically</strong><p>Turn on automatic updates for Windows/macOS, iPhones/Androids, web browsers, and payment terminals to close known security holes.</p></div></div>
+    <div class="checklist-item"><input type="checkbox" class="chk" onclick="calcScore()" /><div><strong>3. Keep an Offline Backup Copy &amp; Test It</strong><p>Save critical customer, tax, and business files to an external drive unplugged from the internet, and test restoring a file.</p></div></div>
+    <div class="checklist-item"><input type="checkbox" class="chk" onclick="calcScore()" /><div><strong>4. Call to Verify Any Payment or Routing Change</strong><p>Never wire funds or change vendor bank account details based solely on an email or text—always call a known, trusted phone number first.</p></div></div>
+    <script>
+      function calcScore() {
+        var c = document.querySelectorAll('.chk:checked').length;
+        var p = Math.round((c / 4) * 100);
+        document.getElementById('progress-fill').style.width = p + '%';
+        document.getElementById('score-text').innerText = 'Readiness Score: ' + c + ' / 4 Completed (' + p + '%)';
+      }
+    </script>
+  </div>
+</section>
+
+<section id="plan" class="container" style="padding-top: 0;">
+  <div class="card">
+    <h2>Fill-in-the-Blank Incident Response Card</h2>
+    <p class="subtitle">Fill this out and click <strong>Print Emergency Card</strong> to keep a paper copy near your desk.</p>
+    <div class="form-grid">
+      <div><label>Business Name</label><input type="text" placeholder="e.g., Abington Corner Bakery" /></div>
+      <div><label>Business Owner / Incident Lead</label><input type="text" placeholder="Full Name &amp; Mobile Number" /></div>
+      <div><label>Business Bank Fraud Department</label><input type="text" placeholder="Bank Name &amp; 24/7 Wire Recall Phone" /></div>
+      <div><label>IT / Website / Email Provider Support</label><input type="text" placeholder="Provider &amp; Support Number" /></div>
